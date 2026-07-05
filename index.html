@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#2A9D8F" />
+  <meta name="description" content="AditsBlogs Arcade Rush - a fast browser arcade game where you collect keywords, dodge spam bots, and build traffic streaks." />
+  <title>AditsBlogs Arcade Rush</title>
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" href="icon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="shell">
+    <section class="topbar" aria-label="Game header">
+      <div class="brand">
+        <img src="icon.svg" alt="AditsBlogs Arcade Rush icon" />
+        <div>
+          <p class="eyebrow">AditsBlogs Presents</p>
+          <h1>Arcade Rush</h1>
+        </div>
+      </div>
+      <a class="site-link" href="https://aditsblogs.com/free-tools/" target="_blank" rel="noreferrer">Free Tools</a>
+    </section>
+
+    <section class="game-card">
+      <div class="stats" aria-live="polite">
+        <div><span>Score</span><strong id="score">0</strong></div>
+        <div><span>Best</span><strong id="best">0</strong></div>
+        <div><span>Level</span><strong id="level">1</strong></div>
+        <div><span>Combo</span><strong id="combo">x1</strong></div>
+      </div>
+
+      <div class="canvas-wrap">
+        <canvas id="game" width="420" height="720" aria-label="AditsBlogs Arcade Rush game canvas"></canvas>
+
+        <div id="overlay" class="overlay show">
+          <div class="panel">
+            <p class="tag">Fast • Mobile • No install</p>
+            <h2>Build Traffic. Beat Spam. Become Authority.</h2>
+            <p class="copy">Move the teal rocket, collect keywords and traffic boosts, shoot spam bots, dodge algorithm bombs, and protect your streak.</p>
+            <div class="mode-row" role="group" aria-label="Game mode">
+              <button data-mode="classic" class="mode active">Classic</button>
+              <button data-mode="daily" class="mode">Daily</button>
+              <button data-mode="rush" class="mode">60s Rush</button>
+            </div>
+            <button id="startBtn" class="primary">Start Game</button>
+            <button id="howBtn" class="secondary">How to Play</button>
+            <div id="howBox" class="how-box" hidden>
+              <p><strong>Desktop:</strong> Arrow keys / A D to move, Space to shoot, P to pause.</p>
+              <p><strong>Mobile:</strong> Drag your finger to move. Tap the Shoot button.</p>
+              <p><strong>Goal:</strong> Collect green keywords, orange traffic, and blue shields. Avoid red spam bots and navy bombs.</p>
+            </div>
+          </div>
+        </div>
+
+        <div id="toast" class="toast" role="status" aria-live="polite"></div>
+      </div>
+
+      <div class="controls" aria-label="Mobile controls">
+        <button id="leftBtn" class="control">◀</button>
+        <button id="shootBtn" class="shoot">SHOOT</button>
+        <button id="rightBtn" class="control">▶</button>
+      </div>
+
+      <div class="actions">
+        <button id="pauseBtn">Pause</button>
+        <button id="restartBtn">Restart</button>
+        <button id="shareBtn">Share Score</button>
+      </div>
+    </section>
+
+    <section class="leaderboard">
+      <h2>Local Leaderboard</h2>
+      <ol id="leaderboardList"></ol>
+    </section>
+
+    <section class="growth-note">
+      <h2>Monetization Ready</h2>
+      <p>This game is built as a traffic magnet: add it to AditsBlogs, put a CTA below the result screen, and later connect a global leaderboard + email capture.</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

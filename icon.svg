@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="AditsBlogs Arcade Rush icon">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2A9D8F"/>
+      <stop offset="1" stop-color="#264653"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="#F7FAFC"/>
+  <rect x="48" y="48" width="416" height="416" rx="96" fill="url(#g)"/>
+  <path d="M256 86c52 74 92 170 92 250 0 42-35 76-92 76s-92-34-92-76c0-80 40-176 92-250z" fill="#fff"/>
+  <circle cx="256" cy="222" r="42" fill="#F4A261"/>
+  <path d="M195 346c-34 17-61 45-79 84 41-13 75-29 102-50zM317 346c34 17 61 45 79 84-41-13-75-29-102-50z" fill="#F4A261"/>
+  <path d="M238 412h36l-18 54z" fill="#F4A261"/>
+  <text x="256" y="172" text-anchor="middle" font-size="58" font-weight="900" font-family="Arial, sans-serif" fill="#264653">AB</text>
+</svg>
